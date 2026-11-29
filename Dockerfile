@@ -1,4 +1,4 @@
-FROM ghcr.io/openclaw/openclaw:2026.11.10
+FROM ghcr.io/openclaw/openclaw:2026.11.12
 
 # apt packages
 USER root
